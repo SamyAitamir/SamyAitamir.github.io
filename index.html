@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Samy Ait Amir — Data science &amp; IA | Portfolio</title>
+  <meta name="description" content="Portfolio de Samy Ait Amir, étudiant en Master MIASHS (méthodes quantitatives et modélisation) à l'Université de Lille. Statistiques, machine learning, Python, R et SQL. Recherche une alternance." />
+  <meta name="author" content="Samy Ait Amir" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Samy Ait Amir — Data science &amp; IA" />
+  <meta property="og:description" content="Mathématiques, statistiques et machine learning au service de questions économiques et business." />
+  <meta property="og:image" content="images/profil.jpg" />
+
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Aller au contenu principal</a>
+
+  <!-- ============ HEADER / NAVIGATION ============ -->
+  <header class="site-header" id="top">
+    <div class="container header__inner">
+      <a class="brand" href="#top">Samy Ait Amir</a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Ouvrir le menu">
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+      </button>
+
+      <nav class="nav" id="primaryNav" aria-label="Navigation principale">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#top">Accueil</a></li>
+          <li><a class="nav__link" href="#projets">Projets</a></li>
+          <li><a class="nav__link" href="#apropos">À propos</a></li>
+          <li><a class="nav__link nav__link--cta" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="eyebrow">Master MIASHS — Méthodes quantitatives &amp; modélisation</p>
+          <h1 id="hero-title" class="hero__title">
+            Je transforme des données en
+            <span class="accent-text">décisions mesurables</span>.
+          </h1>
+          <p class="hero__lead">
+            Issu d'un parcours mêlant mathématiques, informatique et analyse de données,
+            je m'oriente vers la <strong>data science</strong> : donner du sens aux chiffres,
+            de l'extraction en <strong>SQL</strong> et <strong>Python</strong> jusqu'à la
+            modélisation statistique et sa restitution auprès des décideurs.
+            <br />
+            <span class="hero__seeking">Je recherche une alternance dans le cadre d'un double master.</span>
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#projets">Voir mes projets</a>
+            <a class="btn btn--ghost" href="assets/Ait_Amir_Samy_CV.pdf" download="CV-Samy-Ait-Amir.pdf">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+              Télécharger mon CV
+            </a>
+          </div>
+
+          <ul class="hero__stats" aria-label="Repères">
+            <li><strong>M2 MIASHS</strong><span>Université de Lille</span></li>
+            <li><strong>7 ans</strong><span>de pratique de Python</span></li>
+            <li><strong>4 mois</strong><span>de stage data &amp; BI en entreprise</span></li>
+          </ul>
+        </div>
+
+        <figure class="hero__figure">
+          <img class="hero__avatar" src="images/profil.jpg" alt="Portrait de Samy Ait Amir" width="760" height="950" />
+          <figcaption class="hero__badge">
+            <span class="dot" aria-hidden="true"></span> Disponible pour l'alternance
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ PROJETS ============ -->
+    <section class="section" id="projets" aria-labelledby="projets-title">
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow">Réalisations</p>
+          <h2 id="projets-title" class="section__title">Projets</h2>
+          <p class="section__lead">
+            Une sélection de travaux universitaires et professionnels en statistiques,
+            machine learning et business intelligence.
+          </p>
+        </header>
+
+        <!-- Filtres générés dynamiquement depuis les technologies du JSON -->
+        <div class="filters" id="projectFilters" role="group" aria-label="Filtrer les projets par technologie"></div>
+
+        <!-- Grille injectée par js/main.js à partir de data/projects.json -->
+        <div class="projects" id="projectsGrid" aria-live="polite" aria-busy="true">
+          <p class="projects__state">Chargement des projets…</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ À PROPOS ============ -->
+    <section class="section section--alt" id="apropos" aria-labelledby="apropos-title">
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow">Profil</p>
+          <h2 id="apropos-title" class="section__title">À propos</h2>
+        </header>
+
+        <div class="about">
+          <div class="about__main">
+            <p class="about__intro">
+              Après une classe préparatoire scientifique et une année d'école d'ingénieur,
+              j'ai choisi le <strong>MIASHS</strong> pour travailler là où les mathématiques
+              rencontrent des questions concrètes : entreprise, économie, comportements.
+              Curieux, rigoureux et autonome, ce qui m'intéresse n'est pas seulement de faire
+              tourner un modèle, mais de comprendre <em>ce qu'il dit du problème réel</em> —
+              et où s'arrêtent ses conclusions.
+            </p>
+
+            <h3 class="about__subtitle">Expérience</h3>
+            <ol class="timeline">
+              <li class="timeline__item">
+                <span class="timeline__date">Janvier – mai 2026</span>
+                <h4 class="timeline__role">Stage — Ingénieur data &amp; Business Intelligence</h4>
+                <p class="timeline__place">Télémaque</p>
+                <p class="timeline__desc">
+                  Développement de rapports statistiques sous R (A/B testing, aide à la décision),
+                  extraction et stockage d'assets publicitaires via les APIs Facebook et Google Ads,
+                  conception d'un data warehouse PostgreSQL et du dashboard analytique associé
+                  (funnel analysis, performance des campagnes).
+                </p>
+              </li>
+              <li class="timeline__item">
+                <span class="timeline__date">Étés 2021 – 2025</span>
+                <h4 class="timeline__role">Opérateur logistique et distribution</h4>
+                <p class="timeline__place">Manpower</p>
+                <p class="timeline__desc">
+                  Cinq étés consécutifs en intérim : logistique et distribution, en délais imposés.
+                </p>
+              </li>
+            </ol>
+
+            <h3 class="about__subtitle">Formation</h3>
+            <ul class="edu">
+              <li class="edu__item">
+                <span class="edu__date">2025 – 2026</span>
+                <span class="edu__degree">Master 2 MIASHS — Méthodes quantitatives et modélisation pour l'entreprise</span>
+                <span class="edu__place">Université de Lille</span>
+              </li>
+              <li class="edu__item">
+                <span class="edu__date">2024 – 2025</span>
+                <span class="edu__degree">Master 1 MIASHS — Web Analyst</span>
+                <span class="edu__place">Université de Lille · mention Bien</span>
+              </li>
+              <li class="edu__item">
+                <span class="edu__date">2022 – 2024</span>
+                <span class="edu__degree">Licence MIASHS</span>
+                <span class="edu__place">Université de Lille</span>
+              </li>
+              <li class="edu__before">
+                Avant cela : classe préparatoire scientifique MPSI/PSI au lycée Jean Bart
+                et une première année d'école d'ingénieur à Polytech Lille.
+              </li>
+            </ul>
+
+            <p class="about__note">
+              <a class="card__link" href="assets/Ait_Amir_Samy_CV.pdf" download="CV-Samy-Ait-Amir.pdf">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+                Parcours complet et détail des enseignements dans le CV
+              </a>
+            </p>
+          </div>
+
+          <aside class="about__side">
+            <h3 class="about__subtitle">Compétences techniques</h3>
+
+            <div class="skills">
+              <h4 class="skills__group">Langages</h4>
+              <ul class="badges">
+                <li class="badge">Python · 7 ans</li>
+                <li class="badge">SQL · 6 ans</li>
+                <li class="badge">R · 4 ans</li>
+                <li class="badge">HTML / CSS / JS · 2 ans</li>
+              </ul>
+
+              <h4 class="skills__group">Data &amp; Machine Learning</h4>
+              <ul class="badges">
+                <li class="badge">pandas</li>
+                <li class="badge">scikit-learn</li>
+                <li class="badge">TensorFlow</li>
+                <li class="badge">BeautifulSoup</li>
+                <li class="badge">Django</li>
+                <li class="badge">PostgreSQL</li>
+              </ul>
+
+              <h4 class="skills__group">Méthodes</h4>
+              <ul class="badges">
+                <li class="badge">Statistiques bayésiennes</li>
+                <li class="badge">Statistiques extrêmes</li>
+                <li class="badge">Économétrie du risque</li>
+                <li class="badge">Grande dimension</li>
+                <li class="badge">Méthodes de prévision</li>
+                <li class="badge">Données spatiales</li>
+              </ul>
+
+              <h4 class="skills__group">BI &amp; Web analytics</h4>
+              <ul class="badges">
+                <li class="badge">Tableau</li>
+                <li class="badge">Power BI</li>
+                <li class="badge">Excel avancé</li>
+                <li class="badge">Google Analytics</li>
+                <li class="badge">SEO</li>
+                <li class="badge">Make (no-code)</li>
+              </ul>
+            </div>
+
+            <h3 class="about__subtitle">Langues</h3>
+            <ul class="langs">
+              <li><span>Français</span><strong>Langue maternelle</strong></li>
+              <li><span>Anglais</span><strong>Courant</strong></li>
+              <li><span>Allemand</span><strong>Intermédiaire</strong></li>
+            </ul>
+
+            <h3 class="about__subtitle">Centres d'intérêt</h3>
+            <ul class="interests">
+              <li>
+                <strong>Intelligence artificielle</strong>
+                <span>Apprentissage automatique, modèles de langage, interprétabilité.</span>
+              </li>
+              <li>
+                <strong>Économie</strong>
+                <span>Marchés financiers, économie de l'entreprise, évaluation du risque.</span>
+              </li>
+              <li>
+                <strong>Sport &amp; jeux vidéo</strong>
+                <span>Musculation régulière et jeux de stratégie.</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="section__head section__head--center">
+          <p class="eyebrow">Échangeons</p>
+          <h2 id="contact-title" class="section__title">Contact</h2>
+          <p class="section__lead">
+            Basé à Valbonne (06), mobile pour une alternance.
+            Une question, une offre ou simplement l'envie de parler data ?
+            Je réponds sous 48&nbsp;heures.
+          </p>
+        </header>
+
+        <div class="contact-grid">
+          <a class="contact-card" href="mailto:samy.aitamir.pro@gmail.com">
+            <svg class="icon icon--lg" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            <span class="contact-card__label">Email</span>
+            <span class="contact-card__value">samy.aitamir.pro@gmail.com</span>
+          </a>
+
+          <a class="contact-card" href="https://github.com/SamyAitamir" target="_blank" rel="noopener noreferrer">
+            <svg class="icon icon--lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.5-4-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+            <span class="contact-card__label">GitHub</span>
+            <span class="contact-card__value">@SamyAitamir</span>
+          </a>
+
+          <a class="contact-card contact-card--accent" href="assets/Ait_Amir_Samy_CV.pdf" download="CV-Samy-Ait-Amir.pdf">
+            <svg class="icon icon--lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+            <span class="contact-card__label">Curriculum vitae</span>
+            <span class="contact-card__value">Télécharger le PDF</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">© <span id="year">2026</span> Samy Ait Amir — Tous droits réservés.</p>
+      <p class="footer__meta">Site statique en HTML, CSS et JavaScript vanilla, hébergé sur GitHub&nbsp;Pages.</p>
+      <a class="footer__top" href="#top">Haut de page ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
