@@ -65,6 +65,9 @@
     const image        = safeUrl(project.image);
     const github       = safeUrl(project.lien_github);
     const demo         = safeUrl(project.lien_demo);
+    const phare        = project.mis_en_avant === true;
+    // Lien principal de la carte entière : la démo si elle existe, sinon le code.
+    const principal    = demo || github;
 
     const badges = technologies
       .map((tech) => `<li class="badge">${escapeHtml(tech)}</li>`)
@@ -82,10 +85,13 @@
     ].join("");
 
     return `
-      <article class="card reveal" style="--delay:${index * 70}ms">
+      <article class="card${phare ? " card--featured" : ""}${principal ? " card--clickable" : ""} reveal" style="--delay:${index * 70}ms">
         ${media}
         <div class="card__body">
-          <h3 class="card__title">${titre}</h3>
+          ${phare ? `<p class="card__flag">Projet phare</p>` : ""}
+          <h3 class="card__title">${principal
+            ? `<a class="card__title-link" href="${escapeHtml(principal)}" target="_blank" rel="noopener noreferrer">${titre}</a>`
+            : titre}</h3>
           <p class="card__desc">${description}</p>
           <ul class="card__tech">${badges}</ul>
           ${links ? `<div class="card__links">${links}</div>` : ""}
@@ -95,10 +101,14 @@
 
   /** Affiche la liste (filtrée) des projets dans la grille. */
   function renderProjects() {
-    const visible = activeFilter === "*"
+    const filtered = activeFilter === "*"
       ? allProjects
       : allProjects.filter((p) =>
           Array.isArray(p.technologies) && p.technologies.includes(activeFilter));
+
+    // Les projets "mis_en_avant" passent en tête ; l'ordre du JSON est conservé sinon.
+    const visible = [...filtered].sort((a, b) =>
+      (b.mis_en_avant === true) - (a.mis_en_avant === true));
 
     grid.innerHTML = visible.length
       ? visible.map(renderCard).join("")
@@ -114,8 +124,8 @@
       allProjects.flatMap((p) => Array.isArray(p.technologies) ? p.technologies : [])
     )].sort((a, b) => a.localeCompare(b, "fr"));
 
-    // Moins de deux technologies : le filtre n'apporte rien, on le masque.
-    if (technologies.length < 2) {
+    // Moins de deux projets ou de deux technologies : le filtre n'apporte rien.
+    if (allProjects.length < 2 || technologies.length < 2) {
       filtersWrap.hidden = true;
       return;
     }

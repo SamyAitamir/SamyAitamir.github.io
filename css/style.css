@@ -380,12 +380,37 @@ strong { font-weight: 600; }
   overflow: hidden;
   transition: transform .2s var(--ease), box-shadow .2s var(--ease), border-color .2s var(--ease);
 }
+/* Carte entièrement cliquable : le lien du titre est étiré sur toute la carte
+   (technique "stretched link"), sans imbriquer de lien dans un lien. */
+.card { position: relative; }
+.card--clickable { cursor: pointer; }
+.card__title-link::after { content: ""; position: absolute; inset: 0; z-index: 1; }
+.card--clickable:hover .card__title { color: var(--accent); }
+.card__title-link:focus-visible { outline: none; }
+.card--clickable:has(.card__title-link:focus-visible) { outline: 2px solid var(--accent); outline-offset: 3px; }
+/* Les liens secondaires (Code source / Démo) restent cliquables au-dessus de l'étirement */
+.card__links { position: relative; z-index: 2; }
 .card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); border-color: var(--border-strong); }
 
 .card__media { position: relative; aspect-ratio: 16 / 9; background: var(--bg-alt); border-bottom: 1px solid var(--border); }
 .card__img { width: 100%; height: 100%; object-fit: cover; }
 
 .card__body { display: flex; flex-direction: column; flex: 1; padding: var(--sp-5); gap: var(--sp-3); }
+
+/* Projet phare ("mis_en_avant": true dans le JSON) */
+.card--featured { border-color: var(--accent-border); }
+.card__flag {
+  align-self: flex-start;
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--accent-dark);
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius-full);
+  padding: 0.125rem 0.625rem;
+}
 .card__title { font-size: var(--fs-h3); }
 .card__desc { color: var(--text-muted); font-size: var(--fs-sm); flex: 1; }
 
@@ -599,6 +624,19 @@ strong { font-weight: 600; }
 
   .hero__inner { grid-template-columns: 1.25fr 1fr; align-items: center; gap: var(--sp-8); }
   .about { grid-template-columns: 1.4fr 1fr; gap: var(--sp-8); }
+
+  /* Projet phare : pleine largeur, visuel à gauche et texte à droite */
+  .card--featured { grid-column: 1 / -1; display: grid; grid-template-columns: 1.3fr 1fr; }
+  .card--featured .card__media {
+    aspect-ratio: auto;
+    min-height: 100%;
+    border-bottom: none;
+    border-right: 1px solid var(--border);
+  }
+  /* contain : l'image (capture d'écran, schéma) n'est jamais rognée */
+  .card--featured .card__img { object-fit: contain; }
+  .card--featured .card__body { padding: var(--sp-6); justify-content: center; }
+  .card--featured .card__desc { flex: 0; font-size: var(--fs-base); }
 }
 
 /* ≥ 1100px : trois colonnes de projets */

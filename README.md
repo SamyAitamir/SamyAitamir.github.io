@@ -34,6 +34,8 @@ Ouvrir `data/projects.json` et ajouter un objet au tableau :
 - `technologies` alimente automatiquement les badges **et** les boutons de filtre.
 - `image` : laisser `""` pour une carte sans visuel (format conseillé : 16/9, 800×450).
 - `lien_github` / `lien_demo` : laisser `""` pour masquer le lien.
+- `mis_en_avant` (facultatif) : `true` affiche le projet en tête, en pleine largeur, avec
+  l'étiquette « Projet phare ». À réserver aux projets d'IA les plus représentatifs.
 
 Aucune modification du HTML ou du CSS n'est nécessaire.
 

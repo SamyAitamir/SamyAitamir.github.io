@@ -1,26 +1,19 @@
 [
   {
-    "titre": "Modélisation du S&P 500 — mémoire de M1",
-    "description": "Mémoire consacré à la modélisation statistique de l'indice S&P 500 : analyse des rendements, étude des valeurs extrêmes et comparaison de méthodes de prévision. Le travail insiste sur la validation hors échantillon et sur la lecture économique des résultats plutôt que sur la seule performance brute.",
-    "technologies": ["R", "Séries temporelles", "Statistiques extrêmes", "Finance"],
-    "image": "images/project-sp500.svg",
-    "lien_github": "",
-    "lien_demo": ""
-  },
-  {
-    "titre": "Étude quantitative des accidents de la route",
-    "description": "Projet de licence sur les données publiques d'accidentologie : nettoyage et croisement des bases, analyse exploratoire des facteurs de risque (heure, météo, type de véhicule) et modèles de classification pour prédire la gravité des accidents.",
-    "technologies": ["Python", "pandas", "Machine Learning", "Data visualisation"],
-    "image": "images/project-accidents.svg",
-    "lien_github": "",
-    "lien_demo": ""
-  },
-  {
-    "titre": "Entrepôt de données publicitaires et dashboard analytique",
-    "description": "Réalisé en stage : extraction automatisée des assets et métriques publicitaires via les APIs Facebook et Google Ads, stockage dans un entrepôt PostgreSQL, puis dashboard de suivi (funnel analysis, performance des campagnes) et rapports statistiques sous R pour l'aide à la décision.",
-    "technologies": ["PostgreSQL", "R", "APIs", "Business Intelligence"],
-    "image": "images/project-datawarehouse.svg",
-    "lien_github": "",
-    "lien_demo": ""
+    "titre": "Analyse d'avis en français avec un LLM local",
+    "description": "Pipeline NLP 100 % local sur une GTX 1060 (6 Go) : Mistral 7B quantifié, servi par Ollama, face à un BERT multilingue pour classer le sentiment de critiques Allociné, et KeyBERT face au LLM pour en extraire les thèmes. Biais de la première comparaison détecté puis corrigé, évaluation sur 500 avis avec IC 95 %, tests de McNemar et analyse des erreurs : Mistral atteint 98,2 %, sans écart significatif avec BERT.",
+    "technologies": [
+      "Python",
+      "Mistral 7B",
+      "Ollama",
+      "BERT",
+      "KeyBERT",
+      "NLP",
+      "Évaluation statistique"
+    ],
+    "image": "images/project-avis-llm.svg",
+    "lien_github": "https://github.com/SamyAitamir/analyse-avis-llm",
+    "lien_demo": "",
+    "mis_en_avant": true
   }
 ]

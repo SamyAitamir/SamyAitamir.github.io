@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Accuracy et intervalles de confiance à 95 % de Mistral 7B et BERT sur 399 avis Allociné">
+  <rect width="800" height="450" fill="#f7f8fa"/>
+  <g font-family="Inter, -apple-system, Segoe UI, sans-serif">
+  <text x="40" y="58" font-size="30" font-weight="700" fill="#14171f">LLM local vs BERT</text>
+  <text x="40" y="94" font-size="21" fill="#5b6472">Accuracy et IC 95&#8239;% · 399 avis Allociné</text>
+  <line x1="290.0" y1="128" x2="290.0" y2="350" stroke="#e1e4e9" stroke-width="1.5"/>
+  <text x="290.0" y="378" text-anchor="middle" font-size="18" fill="#8a92a0">92&#8239;%</text>
+  <line x1="382.5" y1="128" x2="382.5" y2="350" stroke="#e1e4e9" stroke-width="1.5"/>
+  <text x="382.5" y="378" text-anchor="middle" font-size="18" fill="#8a92a0">94&#8239;%</text>
+  <line x1="475.0" y1="128" x2="475.0" y2="350" stroke="#e1e4e9" stroke-width="1.5"/>
+  <text x="475.0" y="378" text-anchor="middle" font-size="18" fill="#8a92a0">96&#8239;%</text>
+  <line x1="567.5" y1="128" x2="567.5" y2="350" stroke="#e1e4e9" stroke-width="1.5"/>
+  <text x="567.5" y="378" text-anchor="middle" font-size="18" fill="#8a92a0">98&#8239;%</text>
+  <line x1="660.0" y1="128" x2="660.0" y2="350" stroke="#e1e4e9" stroke-width="1.5"/>
+  <text x="660.0" y="378" text-anchor="middle" font-size="18" fill="#8a92a0">100&#8239;%</text>
+  <text x="270" y="176" text-anchor="end" font-size="23" font-weight="500" fill="#14171f">Mistral 7B · 1-5</text>
+  <line x1="494.6" y1="168" x2="620.6" y2="168" stroke="#2563eb" stroke-width="8" stroke-linecap="round" opacity=".3"/>
+  <circle cx="578.9" cy="168" r="12" fill="#2563eb" stroke="#fff" stroke-width="3"/>
+  <text x="682" y="176" font-size="24" font-weight="700" fill="#2563eb">98,2&#8239;%</text>
+  <text x="270" y="248" text-anchor="end" font-size="23" font-weight="500" fill="#14171f">Mistral 7B · binaire</text>
+  <line x1="434.8" y1="240" x2="588.5" y2="240" stroke="#2563eb" stroke-width="8" stroke-linecap="round" opacity=".3"/>
+  <circle cx="532.5" cy="240" r="12" fill="#2563eb" stroke="#fff" stroke-width="3"/>
+  <text x="682" y="248" font-size="24" font-weight="700" fill="#2563eb">97,2&#8239;%</text>
+  <text x="270" y="320" text-anchor="end" font-size="23" font-weight="500" fill="#14171f">BERT · 1-5</text>
+  <line x1="377.5" y1="312" x2="554.0" y2="312" stroke="#8a92a0" stroke-width="8" stroke-linecap="round" opacity=".3"/>
+  <circle cx="486.1" cy="312" r="12" fill="#8a92a0" stroke="#fff" stroke-width="3"/>
+  <text x="682" y="320" font-size="24" font-weight="700" fill="#5b6472">96,2&#8239;%</text>
+  <text x="40" y="420" font-size="19" fill="#5b6472">100&#8239;% local · GTX 1060 6 Go · Mistral 7B via Ollama</text>
+  </g>
+</svg>
