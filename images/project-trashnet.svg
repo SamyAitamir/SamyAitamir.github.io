@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="F1 macro en validation sur TrashNet : modèles pré-entraînés en frozen et finetune, comparés à un CNN entraîné de zéro">
+  <rect width="800" height="450" fill="#f7f8fa"/>
+  <g font-family="Inter, -apple-system, Segoe UI, sans-serif">
+  <text x="40" y="58" font-size="30" font-weight="700" fill="#14171f">Transfert vs entraînement de zéro</text>
+  <text x="40" y="94" font-size="21" fill="#5b6472">F1 macro en validation · TrashNet, 6 classes</text>
+  <line x1="300.0" y1="140" x2="300.0" y2="335" stroke="#e1e4e9" stroke-width="1.5"/>
+  <text x="300.0" y="362" text-anchor="middle" font-size="18" fill="#8a92a0">0,7</text>
+  <line x1="420.0" y1="140" x2="420.0" y2="335" stroke="#e1e4e9" stroke-width="1.5"/>
+  <text x="420.0" y="362" text-anchor="middle" font-size="18" fill="#8a92a0">0,8</text>
+  <line x1="540.0" y1="140" x2="540.0" y2="335" stroke="#e1e4e9" stroke-width="1.5"/>
+  <text x="540.0" y="362" text-anchor="middle" font-size="18" fill="#8a92a0">0,9</text>
+  <line x1="660.0" y1="140" x2="660.0" y2="335" stroke="#e1e4e9" stroke-width="1.5"/>
+  <text x="660.0" y="362" text-anchor="middle" font-size="18" fill="#8a92a0">1,0</text>
+  <line x1="373.2" y1="140" x2="373.2" y2="335" stroke="#8a92a0" stroke-width="2" stroke-dasharray="6 6"/>
+  <text x="373.2" y="130" text-anchor="middle" font-size="17" fill="#5b6472">CNN de zéro 0,76</text>
+  <text x="280" y="188" text-anchor="end" font-size="23" font-weight="500" fill="#14171f">MobileNetV3-Small</text>
+  <line x1="484.8" y1="180" x2="567.6" y2="180" stroke="#2563eb" stroke-width="5" opacity=".3"/>
+  <circle cx="484.8" cy="180" r="10" fill="#8a92a0" stroke="#fff" stroke-width="3"/>
+  <circle cx="567.6" cy="180" r="12" fill="#2563eb" stroke="#fff" stroke-width="3"/>
+  <text x="682" y="188" font-size="24" font-weight="700" fill="#2563eb">0,923</text>
+  <text x="280" y="250" text-anchor="end" font-size="23" font-weight="500" fill="#14171f">ResNet-18</text>
+  <line x1="457.2" y1="242" x2="560.4" y2="242" stroke="#2563eb" stroke-width="5" opacity=".3"/>
+  <circle cx="457.2" cy="242" r="10" fill="#8a92a0" stroke="#fff" stroke-width="3"/>
+  <circle cx="560.4" cy="242" r="12" fill="#2563eb" stroke="#fff" stroke-width="3"/>
+  <text x="682" y="250" font-size="24" font-weight="700" fill="#2563eb">0,917</text>
+  <text x="280" y="312" text-anchor="end" font-size="23" font-weight="500" fill="#14171f">EfficientNet-B0</text>
+  <line x1="540.0" y1="304" x2="583.2" y2="304" stroke="#2563eb" stroke-width="5" opacity=".3"/>
+  <circle cx="540.0" cy="304" r="10" fill="#8a92a0" stroke="#fff" stroke-width="3"/>
+  <circle cx="583.2" cy="304" r="12" fill="#2563eb" stroke="#fff" stroke-width="3"/>
+  <text x="682" y="312" font-size="24" font-weight="700" fill="#2563eb">0,936</text>
+  <circle cx="50" cy="404" r="8" fill="#8a92a0"/><text x="66" y="410" font-size="19" fill="#5b6472">frozen</text>
+  <circle cx="160" cy="404" r="9" fill="#2563eb"/><text x="176" y="410" font-size="19" fill="#5b6472">finetune</text>
+  <text x="290" y="410" font-size="19" fill="#5b6472">Test : F1 macro 0,917 ± 0,006</text>
+  </g>
+</svg>

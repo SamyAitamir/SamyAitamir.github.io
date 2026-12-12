@@ -124,8 +124,9 @@
       allProjects.flatMap((p) => Array.isArray(p.technologies) ? p.technologies : [])
     )].sort((a, b) => a.localeCompare(b, "fr"));
 
-    // Moins de deux projets ou de deux technologies : le filtre n'apporte rien.
-    if (allProjects.length < 2 || technologies.length < 2) {
+    // Avec moins de trois projets, filtrer n'apporte rien : on masque les filtres.
+    const MIN_PROJETS_FILTRES = 3;
+    if (allProjects.length < MIN_PROJETS_FILTRES || technologies.length < 2) {
       filtersWrap.hidden = true;
       return;
     }

@@ -31,7 +31,7 @@ Ouvrir `data/projects.json` et ajouter un objet au tableau :
 }
 ```
 
-- `technologies` alimente automatiquement les badges **et** les boutons de filtre.
+- `technologies` alimente automatiquement les badges **et** les boutons de filtre (affichés à partir de 3 projets).
 - `image` : laisser `""` pour une carte sans visuel (format conseillé : 16/9, 800×450).
 - `lien_github` / `lien_demo` : laisser `""` pour masquer le lien.
 - `mis_en_avant` (facultatif) : `true` affiche le projet en tête, en pleine largeur, avec
