@@ -213,7 +213,7 @@
   onScroll();
 
   // Lien de navigation actif selon la section visible
-  const sections = ["#top", "#projets", "#apropos", "#contact"]
+  const sections = ["#top", "#apport", "#projets", "#apropos", "#contact"]
     .map((id) => document.querySelector(id))
     .filter(Boolean);
 

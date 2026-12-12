@@ -327,6 +327,36 @@ strong { font-weight: 600; }
   box-shadow: 0 0 0 3px rgba(22, 163, 74, .15);
 }
 
+/* ---------- 5 bis. CE QUE J'APPORTE ---------- */
+.section--tight { padding-block: var(--sp-7); }
+.values { display: grid; gap: var(--sp-4); }
+.value {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  padding: var(--sp-5);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.value__icon {
+  box-sizing: content-box;
+  padding: 10px;
+  color: var(--accent);
+  background: var(--accent-soft);
+  border-radius: var(--radius);
+}
+.value__title { font-size: var(--fs-h3); }
+.value__text { color: var(--text-muted); font-size: var(--fs-sm); flex: 1; }
+.value__proof {
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--accent);
+  padding-top: var(--sp-3);
+  border-top: 1px solid var(--border);
+}
+.value__proof:hover { color: var(--accent-dark); text-decoration: underline; text-underline-offset: 3px; }
+
 /* ---------- 6. PROJETS ---------- */
 .filters {
   display: flex;
@@ -620,10 +650,13 @@ strong { font-weight: 600; }
     border-radius: var(--radius);
   }
   .nav__link--cta:hover { background: var(--accent-dark); color: #fff; }
+  .nav__link--cta.is-active { color: #fff; }
   .nav__link--cta::after { display: none; }
 
   .hero__inner { grid-template-columns: 1.25fr 1fr; align-items: center; gap: var(--sp-8); }
   .about { grid-template-columns: 1.4fr 1fr; gap: var(--sp-8); }
+  .section--tight { padding-block: var(--sp-8); }
+  .values { grid-template-columns: repeat(3, 1fr); gap: var(--sp-5); }
 
   /* Projet phare : pleine largeur, visuel à gauche et texte à droite */
   .card--featured { grid-column: 1 / -1; display: grid; grid-template-columns: 1.3fr 1fr; }
