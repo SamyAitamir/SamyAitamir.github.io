@@ -30,5 +30,22 @@
     "lien_github": "https://github.com/SamyAitamir/trashnet-classification",
     "lien_demo": "",
     "mis_en_avant": true
+  },
+  {
+    "titre": "Alimentation d'un data warehouse en continu",
+    "description": "Réalisé pendant mon stage data & BI : deux workers Python qui alimentent en continu un data warehouse PostgreSQL (9 tables) à partir des événements RabbitMQ d'une plateforme de consultations par téléphone. Traitement idempotent (upsert, messages périmés ignorés), aucune perte grâce aux files durables et à une file d'erreurs. Données personnelles pseudonymisées par HMAC-SHA256 pour respecter le RGPD. Version publique anonymisée.",
+    "technologies": [
+      "Python",
+      "RabbitMQ",
+      "PostgreSQL",
+      "SQLAlchemy",
+      "Data warehouse",
+      "RGPD"
+    ],
+    "image": "images/project-datawarehouse.svg",
+    "lien_github": "https://github.com/SamyAitamir/datawarehouse-feeder",
+    "lien_demo": "",
+    "mis_en_avant": true,
+    "etiquette": "Projet de stage"
   }
 ]

@@ -88,7 +88,7 @@
       <article class="card${phare ? " card--featured" : ""}${principal ? " card--clickable" : ""} reveal" style="--delay:${index * 70}ms">
         ${media}
         <div class="card__body">
-          ${phare ? `<p class="card__flag">Projet phare</p>` : ""}
+          ${project.etiquette ? `<p class="card__flag">${escapeHtml(project.etiquette)}</p>` : ""}
           <h3 class="card__title">${principal
             ? `<a class="card__title-link" href="${escapeHtml(principal)}" target="_blank" rel="noopener noreferrer">${titre}</a>`
             : titre}</h3>
@@ -124,8 +124,8 @@
       allProjects.flatMap((p) => Array.isArray(p.technologies) ? p.technologies : [])
     )].sort((a, b) => a.localeCompare(b, "fr"));
 
-    // Avec moins de trois projets, filtrer n'apporte rien : on masque les filtres.
-    const MIN_PROJETS_FILTRES = 3;
+    // Avec peu de projets, filtrer n'apporte rien : on masque les filtres.
+    const MIN_PROJETS_FILTRES = 5;
     if (allProjects.length < MIN_PROJETS_FILTRES || technologies.length < 2) {
       filtersWrap.hidden = true;
       return;

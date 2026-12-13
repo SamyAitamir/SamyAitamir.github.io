@@ -31,11 +31,13 @@ Ouvrir `data/projects.json` et ajouter un objet au tableau :
 }
 ```
 
-- `technologies` alimente automatiquement les badges **et** les boutons de filtre (affichés à partir de 3 projets).
+- `technologies` alimente automatiquement les badges **et** les boutons de filtre (affichés à partir de 5 projets).
 - `image` : laisser `""` pour une carte sans visuel (format conseillé : 16/9, 800×450).
 - `lien_github` / `lien_demo` : laisser `""` pour masquer le lien.
-- `mis_en_avant` (facultatif) : `true` affiche le projet en tête, en pleine largeur, avec
-  l'étiquette « Projet phare ». À réserver aux projets d'IA les plus représentatifs.
+- `mis_en_avant` (facultatif) : `true` affiche le projet en tête, en pleine largeur.
+  À réserver aux projets les plus représentatifs.
+- `etiquette` (facultatif) : petite étiquette au-dessus du titre, par exemple « Projet de stage »
+  ou « Projet phare ». Sans ce champ, aucune étiquette n'est affichée.
 
 Aucune modification du HTML ou du CSS n'est nécessaire.
 
